@@ -13,7 +13,7 @@ Commits workflow. The codebase is the [Parbe template](https://github.com/divine
 | `parbe-rust-migration` | Adding a numbered, append-only SQL migration |
 | `parbe-rust-tests` | Integration tests, including the negative authorization cases every write needs |
 | `parbe-frontend-feature` | Pages, server actions and server-only data in `frontend/apps` |
-| `parbe-design-system` | Design tokens, accessibility and the narrow and wide layout checks |
+| `parbe-design-system` | The parbe design reference (`DESIGN.md`), tokens, accessibility and the narrow and wide layout checks |
 | `parbe-verify` | Running the mise checks in order and reading the output |
 | `parbe-git-workflow` | Commit messages, lanes, pull requests and review |
 | `parbe-security-review` | Authorization, organization isolation, secrets and data exposure |
@@ -41,4 +41,4 @@ and `docs/operations.md` in the Parbe codebase.
 
 ## License
 
-None set yet.
+MIT License. See [LICENSE](LICENSE).

@@ -12,8 +12,9 @@ documents below.
 
 1. `AGENTS.md`: layering, organization scope, forbidden actions, Definition of Done.
 2. `docs/architecture.md`: tenancy, roles, the request pipeline, the error envelope and the audit log.
-3. `docs/operations.md`: setup, environment variables, migrations, CI, deployment.
-4. `CONTRIBUTING.md`: lanes, commits, pull requests and the merge gate.
+3. `DESIGN.md`: the design reference. Required reading before any change that affects the interface.
+4. `docs/operations.md`: setup, environment variables, migrations, CI, deployment.
+5. `CONTRIBUTING.md`: lanes, commits, pull requests and the merge gate.
 
 ## Where things are
 
@@ -29,6 +30,7 @@ documents below.
 | `frontend/packages/ui` | Accessible components. |
 | `frontend/packages/brand` | Logo, palette and design tokens (`tokens.css`, `base.css`). |
 | `frontend/packages/validation` | Zod schemas and the error text shared by forms and the API. |
+| `DESIGN.md` | The design reference: colour, type, layout, components and accessibility. Read before any visual change. |
 | `mise.toml` | Every task. Start here for any command. |
 | `scripts/` | `ci.sh` (the CI runner), `guard.sh` (loopback database guard, orchestrator guard), `merge.sh`, `worktree.sh`. |
 | `.github/workflows` | `ci.yml` calls `frontend.yml` and `backend.yml`, which run `scripts/ci.sh`. |

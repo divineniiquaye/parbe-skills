@@ -2,5 +2,6 @@
   "name": "parbe-skills",
   "version": "0.1.0",
   "description": "Skills for working in the parbe codebase: a Rust (Axum, SQLx) API and Next.js admin and web apps in one pnpm workspace, with mise tasks, migrations, tests, design rules and the git workflow.",
+  "license": "MIT",
   "keywords": ["rust", "axum", "sqlx", "postgres", "nextjs", "pnpm", "mise", "conventional-commits"]
 }
