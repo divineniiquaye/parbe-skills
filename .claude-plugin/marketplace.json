@@ -1,0 +1,19 @@
+{
+  "name": "parbe-skills",
+  "owner": {
+    "name": "parbe"
+  },
+  "metadata": {
+    "description": "Claude Code skills for the parbe codebase.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "parbe-skills",
+      "source": ".",
+      "description": "Codebase map, Rust feature, migration and test skills, frontend feature and design rules, verification, git workflow and security review for parbe.",
+      "version": "0.1.0",
+      "category": "development"
+    }
+  ]
+}
