@@ -46,6 +46,17 @@ Work through these in order. Each yes-or-no question has a file to check.
 - Requests reject unknown fields. Input is validated at the boundary with a stable message.
 - Emails are lowercased before comparison and storage.
 
+## 7. Limits, headers and dependencies
+
+- Is a new route expensive, such as an export or a call to a provider? The `/v1` limit counts requests per client
+  address (`backend/crates/api/src/rate_limit.rs`), and the admin app's server is the client for every browser
+  request, so an expensive route needs its own limit or a quota.
+- A refusal for too many requests answers `429 RATE_LIMITED` with `Retry-After`, through the error envelope.
+- A change to `headers()` in an app's `next.config.ts` keeps `X-Frame-Options`, the framing policy,
+  `X-Content-Type-Options`, `Referrer-Policy` and HSTS.
+- A new dependency is needed, maintained and under an accepted license, and its lockfile change is part of the
+  pull request.
+
 ## Report
 
 List each finding with the file and line, the risk, and the fix. Say which checks you did not perform.

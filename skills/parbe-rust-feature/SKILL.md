@@ -34,6 +34,7 @@ Then:
 - Use `parbe_domain::dates` for dates, and `parbe_domain::pagination` for lists. Add no new date crate.
 - Money, if it appears, is an integer in minor units with a currency code. Never a float.
 - A secret field is added to `SENSITIVE_KEYS` in `audit.rs` before it can reach `audit_log`. Never log it.
+- Comments explain why, not what, as `AGENTS.md` requires. Do not restate the code or narrate the change.
 
 ## Checklist
 

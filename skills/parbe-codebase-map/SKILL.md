@@ -20,7 +20,7 @@ documents below.
 
 | Path | What it holds |
 |---|---|
-| `backend/crates/api` | The `parbe-api` binary: the `/v1` router, request ids, access log, panic handling, `/health`. |
+| `backend/crates/api` | The `parbe-api` binary: the `/v1` router, request ids, access log, panic handling, CORS, the per-client rate limit on `/v1` (`rate_limit.rs`), its settings and `/health`. |
 | `backend/crates/domain` | `parbe-domain`: the error envelope, pagination, validation helpers. No I/O. |
 | `backend/crates/parbe` | The application: `auth/` (token verification and the `Actor`), `authz.rs`, `audit.rs`, `config.rs`, `db.rs`, `features/*`, `migrations/`, and the `migrate` and `seed` binaries. |
 | `backend/crates/parbe/tests` | Integration tests, one file per feature, with shared helpers in `common/`. |
