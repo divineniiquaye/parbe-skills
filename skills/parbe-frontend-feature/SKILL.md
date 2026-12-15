@@ -29,6 +29,7 @@ description: Add or change a screen, a server action or server-only data in parb
 - Do not put a secret in a `NEXT_PUBLIC_*` variable or in a client component.
 - Hide what a role cannot do, and still refuse it on the server. The server is the check.
 - A new route is added to `proxy.ts` only if it needs a session gate.
+- Comments explain why, not what, as `AGENTS.md` requires. Do not restate the code or narrate the change.
 
 ## Checklist
 
