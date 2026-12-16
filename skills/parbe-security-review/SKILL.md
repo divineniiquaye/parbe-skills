@@ -48,9 +48,11 @@ Work through these in order. Each yes-or-no question has a file to check.
 
 ## 7. Limits, headers and dependencies
 
-- Is a new route expensive, such as an export or a call to a provider? The `/v1` limit counts requests per client
-  address (`backend/crates/api/src/rate_limit.rs`), and the admin app's server is the client for every browser
-  request, so an expensive route needs its own limit or a quota.
+- Is a new route expensive, such as an export or a call to a provider? The `/v1` limit counts a request with a
+  verified token against its person, and any other request against its client address
+  (`backend/crates/api/src/rate_limit.rs`). An organization has its own limit, counted in `Actor` after the
+  membership check (`backend/crates/parbe/src/auth/extractor.rs`). An expensive route still needs its own limit or a
+  quota.
 - A refusal for too many requests answers `429 RATE_LIMITED` with `Retry-After`, through the error envelope.
 - A change to `headers()` in an app's `next.config.ts` keeps `X-Frame-Options`, the framing policy,
   `X-Content-Type-Options`, `Referrer-Policy` and HSTS.

@@ -20,9 +20,9 @@ documents below.
 
 | Path | What it holds |
 |---|---|
-| `backend/crates/api` | The `parbe-api` binary: the `/v1` router, request ids, access log, panic handling, CORS, the per-client rate limit on `/v1` (`rate_limit.rs`), its settings and `/health`. |
+| `backend/crates/api` | The `parbe-api` binary: the `/v1` router, request ids, access log, panic handling, CORS, the `/v1` rate limit per person and per client address (`rate_limit.rs`), its settings and `/health`. |
 | `backend/crates/domain` | `parbe-domain`: the error envelope, pagination, validation helpers. No I/O. |
-| `backend/crates/parbe` | The application: `auth/` (token verification and the `Actor`), `authz.rs`, `audit.rs`, `config.rs`, `db.rs`, `features/*`, `migrations/`, and the `migrate` and `seed` binaries. |
+| `backend/crates/parbe` | The application: `auth/` (token verification and the `Actor`), `authz.rs`, `audit.rs`, `config.rs`, `db.rs`, `rate_limit.rs` (the counters, and the organization limit), `features/*`, `migrations/`, and the `migrate` and `seed` binaries. |
 | `backend/crates/parbe/tests` | Integration tests, one file per feature, with shared helpers in `common/`. |
 | `frontend/apps/admin` | The workspace app: onboarding, dashboard, team, audit log, settings, sign-in. |
 | `frontend/apps/web` | The public site and the account pages. |
